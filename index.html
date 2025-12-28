@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <script
+      src="https://kit.fontawesome.com/a2499938ec.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="style.css" >
+    <title>portfolio</title>
+  </head>
+<body>
+   <header>
+  <!-- Checkbox invisible -->
+  <input type="checkbox" id="nav-toggle">
+
+  <nav class="header">
+
+    <div class="logo">
+      <h4>Moussa Code</h4>
+    </div>
+
+   
+    <ul class="nav-links">
+      <li><a href="#home">Accueil</a></li>
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+
+    <label for="nav-toggle" class="burger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+  </nav>
+</header>
+
+   <section class="hero" id="home">
+    <div class="hero-container">
+
+      <div class="profile">
+        <img src="images/unnamed.png" alt="Photo de profil" >
+      </div>
+
+      <h3 class="subtitle">
+        Bonjour, je suis <span>Moussa Code</span>
+      </h3>
+
+      <h1 class="title">
+        Développeur Full-Stack basé à Dakar
+      </h1>
+
+      <div class="actions">
+        <a href="#contact" class="btn">
+          Me contacter
+          <span class="icon"></span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">À propos de moi</h2>
+            <p class="about-text ">
+                Je suis un développeur full-stack passionné par la création de solutions web innovantes. Avec une expertise en HTML, CSS, JavaScript, React, Node.js, et bien d'autres technologies, je m'efforce de transformer des idées en applications fonctionnelles et esthétiques. Mon objectif est de contribuer à des projets qui ont un impact positif tout en continuant à apprendre et à évoluer dans le domaine du développement web.
+            </p>
+        </div>
+    </section>
+   <section id="skills" class="skills-section">
+  <div class="container">
+    <h2 class="section-title">Compétences & Technologies</h2>
+
+    <div class="categories">
+      <!-- Exemple de catégorie -->
+      <div class="category">
+        <h3 class="category-title">Frontend</h3>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <img src="images/html-css.png" alt="HTML CSS" >
+            <span>HTML+CSS</span>
+          </div>
+          <div class="skill-item">
+              <img src="images/js.png" alt="JavaScript" >
+              <span>JavaScript</span>
+            </div>
+            <div class="skill-item">
+              <img src="images/react.png" alt="React" >
+              <span>React</span>
+            </div>
+         
+        </div>
+      </div>
+
+      <div class="category">
+        <h3 class="category-title">Backend</h3>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <img src="images/mysql.svg" alt="MySQL" >
+            <span>MySQL</span>
+          </div>
+          <div class="skill-item">
+            <img src="images/laravel.png" alt="Laravel" >
+            <span>Laravel</span>
+          </div>
+          <div class="skill-item">
+            <img src="images/mongodb.png" alt="MongoDB" >
+            <span>MongoDB</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ <section class="project" id="projects">
+    <div class="container">
+        <h2 class="section-title">Projets Réalisés</h2>
+    
+        <div class="projects-grid">
+        
+        <div class="project-item">
+            <img src="images/SenCode1.png" alt="Projet 1" >
+            <h3 class="project-title">SenCode </h3>
+            <p class="project-description">
+            Développement d'un site pour apprendre le code de la route. Avec des fonctionnalités interactives pour tester les connaissances des utilisateurs.
+            </p>
+            <a href="https://sencode.sn/" class="project-link btn" target="_blank">Voir le projet</a>
+        </div>
+        <div class="project-item">
+            <img src="images/H24code.png" alt="Projet 2" >
+            <h3 class="project-title">Partage ton code </h3>
+            <p class="project-description">
+            Développement d'un site pour partager son code.
+            </p>
+            <a href="" class="project-link btn" target="_blank">Voir le projet</a>
+        </div>
+    
+        
+        </div>
+    </div>
+ </section>
+ <section  class="contact" id="contact">
+    <div class="container">
+        <h2 class="section-title">Contactez-moi</h2>
+        <form class="contact-form">
+            <label for="name">Nom:</label>
+            <input type="text" id="name" name="name" required>
+    
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="_replyto" required>
+    
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+    
+            <button type="submit" class="btn">Envoyer</button>
+        </form>
+    </div>
+
+ </section>
+
+ <footer>
+    <div class="container">
+        <p>&copy; 2025 Moussa Code. Tous droits réservés.</p>
+    </div>
+    </footer>
+
+    
+</body>
+</html>
